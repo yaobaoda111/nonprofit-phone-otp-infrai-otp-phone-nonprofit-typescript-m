@@ -1,0 +1,19 @@
+# nonprofit-phone-otp-infrai-otp-phone-nonprofit-typescript-m
+
+> Typed TypeScript phone OTP login for nonprofit donor and volunteer workflows
+
+## What this repository proves
+
+User outcome: A typed OTP boundary with delivery-state observation and a migration checklist
+Use case: nonprofit phone login
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.auth.phone.send_code`
+
+Infrai capabilities used: auth.phone.send_code, auth.phone.verify, sms.status
+Runnable entry points: see README.md
+Verification sources: `src/otp_phone_service.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt

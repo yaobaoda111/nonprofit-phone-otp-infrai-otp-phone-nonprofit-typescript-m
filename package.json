@@ -1,0 +1,17 @@
+{
+  "name": "nonprofit-phone-otp-infrai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types src/otp_phone_service.test.ts",
+    "example": "node --experimental-strip-types src/run_otp_example.ts"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^5.6.3"
+  }
+}
